@@ -1,0 +1,5 @@
+(version 1)
+
+(rule "20mil clearance between signal tracks and GND zone"
+    (constraint clearance (min 20mil))
+    (condition "A.Type == 'Zone' && B.Type == 'Track' && A.NetName == 'GND' && B.hasNetclass('Signal')"))

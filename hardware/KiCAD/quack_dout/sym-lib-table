@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "quack_dout") (type "KiCad") (uri "${KIPRJMOD}/quack_dout.kicad_sym") (options "") (descr ""))
+)

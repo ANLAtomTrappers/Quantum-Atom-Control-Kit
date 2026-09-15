@@ -1,0 +1,32 @@
+# KiCad user state, caches, lock files, and autosaves.
+*.kicad_prl
+*.kicad_pcb.lck
+*.kicad_sch.lck
+~*.lck
+fp-info-cache
+_autosave-*
+_saved_*
+\#auto_saved_files\#
+
+# KiCad backup archives and legacy backup files.
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+*.brd-bak
+*.pro-bak
+*.bck
+*.bak
+*.bak[0-9]*
+
+# Local editing history.
+.history/
+.history_trim/
+
+# Generated previews and fabrication folders; publish reviewed exports separately.
+preview/
+sch_preview/
+*_gerber/
+
+# Keep project files, schematics, boards, design rules, local libraries,
+# library tables, 3D models, and the schematic PDFs in version control.

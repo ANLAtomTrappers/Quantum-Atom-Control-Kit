@@ -1,0 +1,39 @@
+# macOS metadata and filesystem housekeeping.
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+.TemporaryItems/
+.DocumentRevisions-V100/
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder/
+Temporary Items/
+.apdisk
+
+# Windows thumbnails, folder settings, recycle bin, and crash dumps.
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.stackdump
+
+# Linux desktop metadata, trash, and NFS temporary files.
+.directory
+.Trash-*/
+.nfs*
+lost+found/
+
+# Local editor settings, swap files, and backup files.
+.vscode/
+.idea/
+*~
+*.swp
+*.swo
